@@ -32,60 +32,60 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-24 by Iceland Revenue and Customs (Skatturinn) — 50 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Iceland Revenue and Customs (Skatturinn) — 50 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | ISK | export | 82.99 |
-| AUD | ISK | import | 82.99 |
-| BRL | ISK | export | 20.911 |
-| BRL | ISK | import | 20.911 |
-| CAD | ISK | export | 87.33 |
-| CAD | ISK | import | 87.33 |
-| CHF | ISK | export | 149.36 |
-| CHF | ISK | import | 149.36 |
-| CNY | ISK | export | 18.819 |
-| CNY | ISK | import | 18.819 |
-| CZK | ISK | export | 5.61 |
-| CZK | ISK | import | 5.61 |
-| DKK | ISK | export | 18.355 |
-| DKK | ISK | import | 18.355 |
+| AUD | ISK | export | 83.26 |
+| AUD | ISK | import | 83.26 |
+| BRL | ISK | export | 22.654 |
+| BRL | ISK | import | 22.654 |
+| CAD | ISK | export | 88.21 |
+| CAD | ISK | import | 88.21 |
+| CHF | ISK | export | 149.9 |
+| CHF | ISK | import | 149.9 |
+| CNY | ISK | export | 18.931 |
+| CNY | ISK | import | 18.931 |
+| CZK | ISK | export | 5.621 |
+| CZK | ISK | import | 5.621 |
+| DKK | ISK | export | 18.358 |
+| DKK | ISK | import | 18.358 |
 | EUR | ISK | export | 137.2 |
 | EUR | ISK | import | 137.2 |
-| GBP | ISK | export | 163.97 |
-| GBP | ISK | import | 163.97 |
-| HKD | ISK | export | 15.996 |
-| HKD | ISK | import | 15.996 |
-| HUF | ISK | export | 0.3685 |
-| HUF | ISK | import | 0.3685 |
-| ILS | ISK | export | 37.442 |
-| ILS | ISK | import | 37.442 |
-| INR | ISK | export | 1.3499 |
-| INR | ISK | import | 1.3499 |
-| JPY | ISK | export | 0.7885 |
-| JPY | ISK | import | 0.7885 |
-| KRW | ISK | export | 0.093 |
-| KRW | ISK | import | 0.093 |
-| NOK | ISK | export | 12.788 |
-| NOK | ISK | import | 12.788 |
-| NZD | ISK | export | 68.33 |
-| NZD | ISK | import | 68.33 |
-| PLN | ISK | export | 30.771 |
-| PLN | ISK | import | 30.771 |
-| SEK | ISK | export | 12.209 |
-| SEK | ISK | import | 12.209 |
-| SGD | ISK | export | 97.14 |
-| SGD | ISK | import | 97.14 |
-| THB | ISK | export | 3.684 |
-| THB | ISK | import | 3.684 |
+| GBP | ISK | export | 164.33 |
+| GBP | ISK | import | 164.33 |
+| HKD | ISK | export | 16.08 |
+| HKD | ISK | import | 16.08 |
+| HUF | ISK | export | 0.3712 |
+| HUF | ISK | import | 0.3712 |
+| ILS | ISK | export | 38.038 |
+| ILS | ISK | import | 38.038 |
+| INR | ISK | export | 1.3644 |
+| INR | ISK | import | 1.3644 |
+| JPY | ISK | export | 0.7889 |
+| JPY | ISK | import | 0.7889 |
+| KRW | ISK | export | 0.0946 |
+| KRW | ISK | import | 0.0946 |
+| NOK | ISK | export | 12.806 |
+| NOK | ISK | import | 12.806 |
+| NZD | ISK | export | 68.36 |
+| NZD | ISK | import | 68.36 |
+| PLN | ISK | export | 30.666 |
+| PLN | ISK | import | 30.666 |
+| SEK | ISK | export | 12.215 |
+| SEK | ISK | import | 12.215 |
+| SGD | ISK | export | 97.51 |
+| SGD | ISK | import | 97.51 |
+| THB | ISK | export | 3.7156 |
+| THB | ISK | import | 3.7156 |
 | TRY | ISK | export | 2.48 |
 | TRY | ISK | import | 2.48 |
-| USD | ISK | export | 125.42 |
-| USD | ISK | import | 125.42 |
-| XDR | ISK | export | 168.35 |
-| XDR | ISK | import | 168.35 |
-| ZAR | ISK | export | 7.164 |
-| ZAR | ISK | import | 7.164 |
+| USD | ISK | export | 125.94 |
+| USD | ISK | import | 125.94 |
+| XDR | ISK | export | 168.81 |
+| XDR | ISK | import | 168.81 |
+| ZAR | ISK | export | 7.217 |
+| ZAR | ISK | import | 7.217 |
 
 </details>
 
